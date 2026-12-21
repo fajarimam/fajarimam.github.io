@@ -1,5 +1,5 @@
 {
-  "Names": "Nusantara Survivor: waktutimer = interval interstitial seconds; redirect 0 = off, any non-zero value = update required.",
+  "Names": "Konoha Fighter 3D",
   "url1": "http://facebook.com",
   "url2": "http://facebook.com",
   "url3": "http://facebook.com",
@@ -14,7 +14,7 @@
   "fb_banner": "",
   "fb_inter": "",
   "fb_reward": "",
-  "pesan": "Please update Nusantara Survivor to continue.",
+  "pesan": "",
   "mopup": "",
   "mopupbanner": "",
   "startapp": "",
@@ -32,10 +32,10 @@
     {
       "title": "Konoha Fighter",
       "app_url": "https://play.google.com/store/apps/details?id=com.ngalaboh.konohafighter",
-      "icon_url": "https://10m.my.id/projectgame/konohafighterindonesia/konohafighter.png"
+      "icon_url": "https://fajarimam.github.io/nusantarasurvivor/konohafight.png"
     },
     {
-      "title": "Anime Battle war",
+      "title": "Anime War",
       "app_url": "https://play.google.com/store/apps/details?id=com.wilson.animebattleuniverse",
       "icon_url": "https://fajarimam.github.io/gambar/anime.png"
     }
@@ -43,9 +43,8 @@
   "test_ads": "1",
   "interstitial_on_entry": "1",
   "interstitial_on_exit": "1",
-  "free_coin_reward": "1000"
+  "free_coin_reward": "1000",
+  "update_message": "A game update is required. Please update to continue.",
+  "online_only_modes": [],
+  "required_asset_packs": []
 }
-
-
-
-
