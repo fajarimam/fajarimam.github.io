@@ -43,6 +43,11 @@
       "title": "Nusantara Kombat",
       "app_url": "https://play.google.com/store/apps/details?id=com.ngalaboh.konohafighterindonesia",
       "icon_url": "https://fajarimam.github.io/gambar/nusantarakombat.png"
+    },
+    {
+      "title": "Nusantara Survivor",
+      "app_url": "https://play.google.com/store/apps/details?id=com.maul.nusantarasurvivor",
+      "icon_url": "https://fajarimam.github.io/gambar/nusantarasurvivor.png"
     }
   ],
   "test_ads": "1",
