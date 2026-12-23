@@ -30,14 +30,19 @@
   "trigeredafter": 3,
   "more_games": [
     {
-      "title": "Konoha Fighter",
-      "app_url": "https://play.google.com/store/apps/details?id=com.ngalaboh.konohafighter",
-      "icon_url": "https://fajarimam.github.io/nusantarasurvivor/konohafight.png"
+      "title": "Camping Simulator 3D",
+      "app_url": "https://play.google.com/store/apps/details?id=com.wilson.campingsimulator3d",
+      "icon_url": "https://fajarimam.github.io/gambar/camping3d.png"
     },
     {
       "title": "Anime War",
       "app_url": "https://play.google.com/store/apps/details?id=com.wilson.animebattleuniverse",
       "icon_url": "https://fajarimam.github.io/gambar/anime.png"
+    },
+    {
+      "title": "Nusantara Kombat",
+      "app_url": "https://play.google.com/store/apps/details?id=com.ngalaboh.konohafighterindonesia",
+      "icon_url": "https://fajarimam.github.io/gambar/nusantarakombat.png"
     }
   ],
   "test_ads": "1",
