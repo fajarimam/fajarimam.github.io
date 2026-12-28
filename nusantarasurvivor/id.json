@@ -44,7 +44,7 @@
   "interstitial_on_entry": "1",
   "interstitial_on_exit": "1",
   "free_coin_reward": "1000",
-  "require_online": 0
+  "require_online": 1
 }
 
 
